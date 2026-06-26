@@ -624,7 +624,7 @@ def load_and_build():
     X, y = mdf[feat_cols].values, mdf["outcome"].values
     scaler = StandardScaler()
     X_s = scaler.fit_transform(X)
-    lr_model = LogisticRegression(max_iter=1000, random_state=42, multi_class="multinomial", solver="lbfgs")
+    lr_model = LogisticRegression(max_iter=1000, random_state=42, solver="lbfgs")
     lr_model.fit(X_s, y)
 
     # ── 5. Rankings ───────────────────────────────────────────────────────────
